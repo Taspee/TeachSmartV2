@@ -1,0 +1,31 @@
+{
+  "areas_teach": {
+    "cultura_del_aula": {
+      "nombre": "CULTURA DEL AULA",
+      "descripcion": "El docente crea un ambiente que facilita el aprendizaje. El foco aquí no está en la capacidad del docente de corregir los comportamientos negativos de los estudiantes, sino más bien en la medida en que el docente crea un ambiente propicio y establece expectativas positivas.",
+      "elementos": [
+        "Un ambiente propicio para el aprendizaje: tratar a todos los estudiantes respetuosamente, usar lenguaje positivo, responder a las necesidades de los estudiantes y no exhibir sesgos.",
+        "Expectativas positivas de comportamiento: establecer claras expectativas de conducta, reconocer los comportamientos positivos y redirigir el mal comportamiento de forma efectiva."
+      ]
+    },
+    "ensenanza": {
+      "nombre": "ENSEÑANZA",
+      "descripcion": "El docente enseña de una forma que profundiza la comprensión de los estudiantes e incentiva el pensamiento crítico y análisis. El foco no está en los métodos de enseñanza de contenido específico, sino en la facilitación, la verificación del entendimiento, la retroalimentación y el pensamiento crítico.",
+      "elementos": [
+        "Facilitación de la clase: articular objetivos, explicar contenido de múltiples formas, conectar con conocimientos previos y modelar la actividad.",
+        "Verificación del entendimiento: utilizar preguntas y otras estrategias para determinar el nivel de compresión, monitorear a los estudiantes y adaptar la enseñanza.",
+        "Retroalimentación: ofrecer comentarios específicos o indicaciones que ayudan a los estudiantes a clarificar y a identificar éxitos.",
+        "Fomento del pensamiento crítico: hacer preguntas abiertas y ofrecer actividades de análisis activo."
+      ]
+    },
+    "habilidades_socioemocionales": {
+      "nombre": "HABILIDADES SOCIOEMOCIONALES",
+      "descripcion": "El docente fomenta habilidades socioemocionales que permiten a los estudiantes tener éxito tanto dentro como fuera del aula.",
+      "elementos": [
+        "Inculcar la autonomía: ofrecer oportunidades para tomar decisiones y asumir roles significativos.",
+        "Promover la perseverancia: reconocer los esfuerzos, mostrar una actitud positiva frente a los desafíos y enmarcar el fracaso como parte del aprendizaje.",
+        "Promover las habilidades sociales y colaborativas: incentivar la colaboración y promover habilidades interpersonales como la empatía y la resolución de conflictos."
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+version: '3.8'
+
+services:
+  teachsmart:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: teachsmart-app
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+    volumes:
+      # Montar la carpeta files para que se puedan agregar PDFs desde el host
+      - ./files:/app/files
+      # Montar directorio para reportes generados
+      - ./reports:/app/reports
+    working_dir: /app
+    stdin_open: true
+    tty: true
+    # Comando interactivo para permitir selección de archivos
+    command: python main.py
+
+  # Servicio opcional para desarrollo con volúmenes en vivo
+  teachsmart-dev:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: teachsmart-dev
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+    volumes:
+      # Montar todo el código para desarrollo
+      - .:/app
+    working_dir: /app
+    stdin_open: true
+    tty: true
+    command: python main.py
+    profiles: ["dev"]
